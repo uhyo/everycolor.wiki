@@ -15,6 +15,7 @@
 | `#ffffff` | `white` |
 | `#c0c0c0` | `silver` |
 | `#808080` | `gray` |
+| `#000000` | `black` |
 
 # Degree Keywords
 
