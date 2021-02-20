@@ -19,12 +19,13 @@
 
 # Degree Keywords
 
-| Keyword | Ratio (Conceptual) | per128age |
-| - | -: | -: |
-| `half` | 1/2 | 64 |
-| `quarter` | 1/4 | 32 |
-| `somewhat` | 1/8 | 16 |
-| `little` | 1/16 | 8 |
-| `bit` | 1/32 | 4 |
-| `slight` | 1/64 | 2 |
-| `infinitesimal` | 1/128 | 1 |
+| Keyword | Ratio (Conceptual) | per256age | per128age | per64age |
+| - | -: | -: | -: | -: |
+| `half` | 1/2 | 128 | 64 | 32 |
+| `quarter` | 1/4 | 64 | 32 | 16 |
+| `somewhat` | 1/8 | 32 | 16 | 8 |
+| `little` | 1/16 | 16 | 8 | 4 |
+| `bit` | 1/32 | 8 | 4 | 2 |
+| `slight` | 1/64 | 4 | 2 | 1 |
+| `imperceptible` | 1/128 | 2 | 1 | - |
+| `infinitesimal` | 1/256 | 1 | - | - |
